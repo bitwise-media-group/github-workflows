@@ -1,5 +1,19 @@
 # Changelog
 
+## [8.5.1](https://github.com/bitwise-media-group/github-workflows/compare/v8.5.0...v8.5.1) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** update aws-actions/configure-aws-credentials action to v6.3.1 ([#311](https://github.com/bitwise-media-group/github-workflows/issues/311)) ([307517b](https://github.com/bitwise-media-group/github-workflows/commit/307517b74e57becff71e78929c25f525988bfcef))
+* **deps:** update aws-actions/configure-aws-credentials action to v6.3.2 ([#319](https://github.com/bitwise-media-group/github-workflows/issues/319)) ([45ea0dc](https://github.com/bitwise-media-group/github-workflows/commit/45ea0dcc1fbd8ce3cf424e8b869be37b1f810ea4))
+* **deps:** update dependency jdx/mise to v2026.11.16 ([#317](https://github.com/bitwise-media-group/github-workflows/issues/317)) ([2eef1a9](https://github.com/bitwise-media-group/github-workflows/commit/2eef1a98849f78000ee833376c7f94223ff92b3d))
+* **deps:** update dependency jdx/mise to v2026.12.0 ([#320](https://github.com/bitwise-media-group/github-workflows/issues/320)) ([fb3ee57](https://github.com/bitwise-media-group/github-workflows/commit/fb3ee57a39b9c864930f3e5276ecb494f66cdb20))
+* **deps:** update dependency jdx/mise to v2026.12.1 ([#322](https://github.com/bitwise-media-group/github-workflows/issues/322)) ([111ff04](https://github.com/bitwise-media-group/github-workflows/commit/111ff043e99a33e8157ad62f857e9c565d9d1053))
+* **deps:** update github/codeql-action action to v4.39.5 ([#308](https://github.com/bitwise-media-group/github-workflows/issues/308)) ([5456344](https://github.com/bitwise-media-group/github-workflows/commit/5456344442057f2ba9b6d595552bde3026e92a1b))
+* **deps:** update jdx/mise-action action to v5.4.0 ([#316](https://github.com/bitwise-media-group/github-workflows/issues/316)) ([52201e2](https://github.com/bitwise-media-group/github-workflows/commit/52201e2049870dda890b7fe48b09fd0d4534bb10))
+* **deps:** update jdx/mise-action action to v5.5.0 ([#321](https://github.com/bitwise-media-group/github-workflows/issues/321)) ([f356105](https://github.com/bitwise-media-group/github-workflows/commit/f356105456c0973338c384fc8f92de987cf40e32))
+
 ## [8.5.0](https://github.com/bitwise-media-group/github-workflows/compare/v8.4.0...v8.5.0) (2026-11-27)
 
 
