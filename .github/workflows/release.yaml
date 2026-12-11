@@ -268,7 +268,7 @@ jobs:
       # First pass cuts the release only; the release PR is built in a second pass
       # below, once the tag exists.
       - name: Get release version
-        uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7 # v5.0.0
+        uses: googleapis/release-please-action@21a2b05a5faf3c5fea4996318c611f7d506ce848 # v5.0.1
         id: release-please
         with:
           token: ${{ steps.app-token.outputs.token || secrets.GITHUB_TOKEN }}
@@ -315,7 +315,7 @@ jobs:
       # so computing the PR in the same pass that cuts a release treats every
       # released commit as unreleased and opens a duplicate vNext PR.
       - name: Create release pull request
-        uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7 # v5.0.0
+        uses: googleapis/release-please-action@21a2b05a5faf3c5fea4996318c611f7d506ce848 # v5.0.1
         with:
           token: ${{ steps.app-token.outputs.token || secrets.GITHUB_TOKEN }}
           skip-github-release: true
