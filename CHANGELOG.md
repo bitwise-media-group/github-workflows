@@ -1,5 +1,15 @@
 # Changelog
 
+## [8.5.2](https://github.com/bitwise-media-group/github-workflows/compare/v8.5.1...v8.5.2) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update dependency jdx/mise to v2026.12.5 ([#330](https://github.com/bitwise-media-group/github-workflows/issues/330)) ([a7f2192](https://github.com/bitwise-media-group/github-workflows/commit/a7f2192d34c5be0478eb0bf34aaf5c376befa043))
+* **deps:** update googleapis/release-please-action action to v5.0.1 ([#332](https://github.com/bitwise-media-group/github-workflows/issues/332)) ([ddecedc](https://github.com/bitwise-media-group/github-workflows/commit/ddecedccf78609d9b9ced599ee6aafe9d603a0f5))
+* **deps:** update jdx/mise-action action to v5.6.0 ([#331](https://github.com/bitwise-media-group/github-workflows/issues/331)) ([e14f67f](https://github.com/bitwise-media-group/github-workflows/commit/e14f67fa55ff6d2bca14dd1828dcbfd440cb2c23))
+* **deps:** update renovatebot/github-action action to v48.0.2 ([#328](https://github.com/bitwise-media-group/github-workflows/issues/328)) ([25d7429](https://github.com/bitwise-media-group/github-workflows/commit/25d7429029587000ab9d5f2a628f9321ff48b775))
+
 ## [8.5.1](https://github.com/bitwise-media-group/github-workflows/compare/v8.5.0...v8.5.1) (2026-12-09)
 
 
