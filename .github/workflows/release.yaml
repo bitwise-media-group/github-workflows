@@ -396,7 +396,7 @@ jobs:
       # is added automatically). Tools land outside the workspace, so nothing
       # trips GoReleaser's git-dirty check.
       - name: Setup mise
-        uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
+        uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd # v5.6.1
         with:
           # an exact version, and no sha256 input: the action then verifies the
           # download for the runner's platform against the release's Sigstore-signed
@@ -637,7 +637,7 @@ jobs:
       # install here, lazy ones such as uv on first use inside the task. Nothing
       # here is signed or attested, so the mise cache stays on.
       - name: Setup mise
-        uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
+        uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd # v5.6.1
         with:
           # an exact version, and no sha256 input: the action then verifies the
           # download for the runner's platform against the release's Sigstore-signed
