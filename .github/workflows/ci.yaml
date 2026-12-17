@@ -90,7 +90,7 @@ jobs:
       # at .mise/ -- both resolve from the workspace root); a repo with neither
       # fails the task-detection step below with a clear error.
       - name: Setup mise
-        uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
+        uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd # v5.6.1
         with:
           # an exact version, and no sha256 input: the action then verifies the
           # download for the runner's platform against the release's Sigstore-signed
@@ -248,7 +248,7 @@ jobs:
 
       # See the tasks job's Setup mise step: toolchains and dev CLIs install via mise.
       - name: Setup mise
-        uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
+        uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd # v5.6.1
         with:
           # an exact version, and no sha256 input: the action then verifies the
           # download for the runner's platform against the release's Sigstore-signed
