@@ -1,5 +1,43 @@
 # Changelog
 
+## [9.0.0](https://github.com/bitwise-media-group/github-workflows/compare/v8.5.1...v9.0.0) (2026-12-22)
+
+
+### ⚠ BREAKING CHANGES
+
+* .github/workflows/merge-notice.yaml is removed. Callers pinned to an earlier release keep working, but upgrading past this release breaks them. Delete .github/workflows/merge-notice.yaml and copy examples/pull_request_template.md to .github/pull_request_template.md.
+
+### Features
+
+* replace merge-notice workflow with a pull request template ([365e890](https://github.com/bitwise-media-group/github-workflows/commit/365e890c0811f034b0cae2b9d52104fdc2c22aaa))
+
+
+### Bug Fixes
+
+* avoid piping into grep -q in task-detection steps ([cd3f7f3](https://github.com/bitwise-media-group/github-workflows/commit/cd3f7f343768e1a3c2e61da5109de66805240287))
+* **deps:** update actions/create-github-app-token action to v3.5.0 ([#354](https://github.com/bitwise-media-group/github-workflows/issues/354)) ([259b8cf](https://github.com/bitwise-media-group/github-workflows/commit/259b8cf460fb9d4e8b3d1f66e743643825574825))
+* **deps:** update actions/upload-pages-artifact action to v5.0.1 ([#351](https://github.com/bitwise-media-group/github-workflows/issues/351)) ([c975ae0](https://github.com/bitwise-media-group/github-workflows/commit/c975ae0575a1627b385810a91af4d975aed3c82a))
+* **deps:** update aws-actions/configure-aws-credentials action to v6.3.3 ([#347](https://github.com/bitwise-media-group/github-workflows/issues/347)) ([081887f](https://github.com/bitwise-media-group/github-workflows/commit/081887ff08224c3d87fd28c76429620a12319520))
+* **deps:** update dependency jdx/mise to v2026.12.10 ([#349](https://github.com/bitwise-media-group/github-workflows/issues/349)) ([6862c1c](https://github.com/bitwise-media-group/github-workflows/commit/6862c1ca5f0c1b589d29e050db61921bc053d05d))
+* **deps:** update dependency jdx/mise to v2026.12.11 ([#352](https://github.com/bitwise-media-group/github-workflows/issues/352)) ([a84b61b](https://github.com/bitwise-media-group/github-workflows/commit/a84b61b6ca3f7af5cfc857404b7f21c64f6a2a2d))
+* **deps:** update dependency jdx/mise to v2026.12.12 ([#355](https://github.com/bitwise-media-group/github-workflows/issues/355)) ([a9b57a4](https://github.com/bitwise-media-group/github-workflows/commit/a9b57a4b8af4810753feb8b8825d6864a6c90f2c))
+* **deps:** update dependency jdx/mise to v2026.12.5 ([#330](https://github.com/bitwise-media-group/github-workflows/issues/330)) ([a7f2192](https://github.com/bitwise-media-group/github-workflows/commit/a7f2192d34c5be0478eb0bf34aaf5c376befa043))
+* **deps:** update dependency jdx/mise to v2026.12.6 ([#334](https://github.com/bitwise-media-group/github-workflows/issues/334)) ([60ff432](https://github.com/bitwise-media-group/github-workflows/commit/60ff43229d13f5a06cb19d583ea9461974f394eb))
+* **deps:** update dependency jdx/mise to v2026.12.7 ([#339](https://github.com/bitwise-media-group/github-workflows/issues/339)) ([fba5ae9](https://github.com/bitwise-media-group/github-workflows/commit/fba5ae9c48a30ce33aa0ee12760b9e580316cd3e))
+* **deps:** update dependency jdx/mise to v2026.12.8 ([#342](https://github.com/bitwise-media-group/github-workflows/issues/342)) ([99f2a6c](https://github.com/bitwise-media-group/github-workflows/commit/99f2a6cb2675fe79c5ea010550ac4688e07779d5))
+* **deps:** update dependency jdx/mise to v2026.12.9 ([#346](https://github.com/bitwise-media-group/github-workflows/issues/346)) ([848ed55](https://github.com/bitwise-media-group/github-workflows/commit/848ed552d7ca14d48fc387ba7d651b5e460f5b8a))
+* **deps:** update github/codeql-action action to v4.39.6 ([#335](https://github.com/bitwise-media-group/github-workflows/issues/335)) ([0f1bf05](https://github.com/bitwise-media-group/github-workflows/commit/0f1bf0527bf793301f3dbf80ce654d65aeb67e84))
+* **deps:** update github/codeql-action action to v4.39.7 ([#345](https://github.com/bitwise-media-group/github-workflows/issues/345)) ([7c5db99](https://github.com/bitwise-media-group/github-workflows/commit/7c5db9903a3069f4d8463b85e8edca428ea9e9ad))
+* **deps:** update googleapis/release-please-action action to v5.0.1 ([#332](https://github.com/bitwise-media-group/github-workflows/issues/332)) ([ddecedc](https://github.com/bitwise-media-group/github-workflows/commit/ddecedccf78609d9b9ced599ee6aafe9d603a0f5))
+* **deps:** update googleapis/release-please-action action to v5.0.2 ([#336](https://github.com/bitwise-media-group/github-workflows/issues/336)) ([1f7cbe3](https://github.com/bitwise-media-group/github-workflows/commit/1f7cbe3fe0874b89e87c91909dea83cb349d2f3a))
+* **deps:** update googleapis/release-please-action action to v5.0.3 ([#344](https://github.com/bitwise-media-group/github-workflows/issues/344)) ([40f3801](https://github.com/bitwise-media-group/github-workflows/commit/40f3801064150d65130b615d7ae884a62c871ab8))
+* **deps:** update googleapis/release-please-action action to v5.0.4 ([#353](https://github.com/bitwise-media-group/github-workflows/issues/353)) ([54c4d79](https://github.com/bitwise-media-group/github-workflows/commit/54c4d792718910d9d66b977da8ecbd986eb43c04))
+* **deps:** update jdx/mise-action action to v5.6.0 ([#331](https://github.com/bitwise-media-group/github-workflows/issues/331)) ([e14f67f](https://github.com/bitwise-media-group/github-workflows/commit/e14f67fa55ff6d2bca14dd1828dcbfd440cb2c23))
+* **deps:** update jdx/mise-action action to v5.6.1 ([#341](https://github.com/bitwise-media-group/github-workflows/issues/341)) ([afcd5ac](https://github.com/bitwise-media-group/github-workflows/commit/afcd5ac7016b5fef9e207487ebd45328068fce07))
+* **deps:** update jdx/mise-action action to v5.6.2 ([#348](https://github.com/bitwise-media-group/github-workflows/issues/348)) ([6451ba3](https://github.com/bitwise-media-group/github-workflows/commit/6451ba3c23c1c67bbca6184a901329e3993016f3))
+* **deps:** update renovatebot/github-action action to v48.0.2 ([#328](https://github.com/bitwise-media-group/github-workflows/issues/328)) ([25d7429](https://github.com/bitwise-media-group/github-workflows/commit/25d7429029587000ab9d5f2a628f9321ff48b775))
+* **deps:** update renovatebot/github-action action to v48.0.3 ([#340](https://github.com/bitwise-media-group/github-workflows/issues/340)) ([0ff09de](https://github.com/bitwise-media-group/github-workflows/commit/0ff09debbfb5018989a1e13f3dbc3ed7affa3b6c))
+
 ## [8.5.1](https://github.com/bitwise-media-group/github-workflows/compare/v8.5.0...v8.5.1) (2026-12-09)
 
 
