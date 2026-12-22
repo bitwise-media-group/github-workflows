@@ -112,7 +112,7 @@ jobs:
             exit 1
           fi
           tasks="$(mise tasks ls --name-only)"
-          if printf '%s\n' "$tasks" | grep -qxF -- "$TARGET"; then
+          if grep -qxF -- "$TARGET" <<<"$tasks"; then
             echo "run=true" >>"$GITHUB_OUTPUT"
           else
             echo "run=false" >>"$GITHUB_OUTPUT"

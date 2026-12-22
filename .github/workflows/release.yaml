@@ -476,7 +476,8 @@ jobs:
       # to retry -- rather than skip the release.
       - name: Detect the release task
         run: |
-          if ! mise tasks ls --name-only | grep -qxF release; then
+          tasks="$(mise tasks ls --name-only)"
+          if ! grep -qxF release <<<"$tasks"; then
             echo "::error::the release is a draft or .goreleaser.yaml exists, but no 'release' mise task is defined -- include a toolchain archetype that provides it, or define one"
             exit 1
           fi
@@ -649,7 +650,8 @@ jobs:
       # include provides docs-build), so fail rather than publish nothing.
       - name: Detect the docs-build task
         run: |
-          if ! mise tasks ls --name-only | grep -qxF docs-build; then
+          tasks="$(mise tasks ls --name-only)"
+          if ! grep -qxF docs-build <<<"$tasks"; then
             echo "::error::zensical.toml exists but no 'docs-build' mise task is defined -- include the toolchain's common tasks or define one"
             exit 1
           fi
