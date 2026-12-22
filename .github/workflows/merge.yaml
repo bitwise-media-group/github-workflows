@@ -30,8 +30,7 @@
 # The approval signal, which only exists as the PR-attached pull_request_review event,
 # is captured out-of-band by the companion merge-review-ack.yaml (its one job is the
 # only PR-attached check the system creates) and re-enters here as a workflow_run. No
-# pull_request_target is used or needed — that lives only in the separate
-# merge-notice.yaml.
+# pull_request_target is used or needed.
 #
 # Approval re-entry also closes a fork-PR gap: pull_request_review carries no secrets on
 # a fork, so an approval there can never mint a token directly. Routing every approval

@@ -36,8 +36,10 @@ one.
 - **Trusted-trigger allowlist.** `release.yaml`'s `publish`, `docs` and `vanity-tags` jobs run only for `push`,
   `workflow_dispatch` or `schedule`. A reusable workflow can't see how its caller is triggered, so this fails closed if
   someone wires it to `pull_request_target`.
-- **No PR code in privileged contexts.** `merge.yaml` never checks out code. `merge-notice.yaml` uses
-  `pull_request_target` but only posts a static comment.
+- **No `pull_request_target`.** No workflow or example caller in the library triggers on it, so GitHub's default policy
+  that blocks it in public repositories never affects a consumer. Work that needs base-repository rights on a fork PR
+  runs from `issue_comment`, `workflow_run` or `schedule` instead.
+- **No PR code in privileged contexts.** `merge.yaml` never checks out code.
 - **Expressions go in through `env:`.** Caller-supplied values, such as `security.yaml`'s `languages` input, reach shell
   scripts as environment variables and never as `${{ }}` inside the script, which avoids script injection. The only
   interpolated values are `hashFiles()` digests, which can only be hex or empty.

@@ -1,7 +1,7 @@
 ---
 description:
-  How merge.yaml, merge-review-ack.yaml and merge-notice.yaml together merge PRs by fast-forward without check-list
-  clutter.
+  How merge.yaml and merge-review-ack.yaml together merge PRs by fast-forward without check-list clutter, and how a PR
+  template tells contributors.
 ---
 
 # Fast-forward merging
@@ -10,13 +10,14 @@ The organisation merges pull requests by **fast-forwarding** `main` to the PR's 
 rebase buttons all create new commit objects, which drops the author's signature or replaces it with GitHub's. A
 fast-forward moves the ref and leaves the commits untouched, so every signature survives.
 
-Three workflows make up the system:
+Two workflows make up the system:
 
 | Workflow                                                    | Role                                                             |
 | ----------------------------------------------------------- | ---------------------------------------------------------------- |
 | [`merge.yaml`](../workflows/merge.md)                       | does the merging: `/merge`, `/auto-merge`, event and sweep paths |
 | [`merge-review-ack.yaml`](../workflows/merge-review-ack.md) | turns an approval into an event `merge.yaml` can act on          |
-| [`merge-notice.yaml`](../workflows/merge-notice.md)         | tells contributors about the convention                          |
+
+A [PR template](#telling-contributors) tells contributors about the convention.
 
 ## The design constraints
 
@@ -84,6 +85,30 @@ minted. ff-merge decides.
 Renovate never rebases its branches onto `main`, so its PRs can't be fast-forwarded. ff-merge squash-merges PRs from
 `squash-authors` (default `bitwise-renovate[bot]`) through the API instead. The result is a `web-flow`-signed commit
 that satisfies the required-signatures ruleset. Approval and green checks are still required.
+
+## Telling contributors
+
+Newcomers reach for the merge button, so each repository tells them about `/merge` in a pull-request template. Copy
+[`examples/pull_request_template.md`](https://github.com/bitwise-media-group/github-workflows/blob/main/examples/pull_request_template.md)
+to `.github/pull_request_template.md`, and GitHub pre-fills it into the description of every PR opened in the web UI or
+with an interactive `gh pr create`, fork PRs included:
+
+```markdown title=".github/pull_request_template.md"
+--8<-- "examples/pull_request_template.md"
+```
+
+PRs that bots open through the API, such as Renovate's and release-please's, don't use the template, which suits them:
+their authors already know the convention.
+
+A template needs no workflow, token or trigger. The library used to post this notice as a comment from a
+`merge-notice.yaml` workflow, which had to trigger on `pull_request_target` to reach fork PRs. GitHub now blocks that
+event by default in public repositories, so the library dropped the workflow. To migrate, delete the
+`.github/workflows/merge-notice.yaml` caller and add the template.
+
+!!! tip "One template for the whole organisation"
+
+    A `.github/pull_request_template.md` in the organisation's public `.github` repository is the default for every
+    repository that has no template of its own.
 
 ## Org prerequisites
 

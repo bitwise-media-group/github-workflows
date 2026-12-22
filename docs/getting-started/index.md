@@ -49,7 +49,7 @@ Most repositories in the organisation carry the full set:
 | CodeQL (and optionally zizmor) code scanning                      | [`security.yaml`](../workflows/security.md)                                                         |
 | release-please releases, plus GoReleaser binaries or a docs site  | [`release.yaml`](../workflows/release.md)                                                           |
 | merges that keep every commit signature (`/merge`, `/auto-merge`) | [`merge.yaml`](../workflows/merge.md) + [`merge-review-ack.yaml`](../workflows/merge-review-ack.md) |
-| a "this repo merges via `/merge`" note on new PRs                 | [`merge-notice.yaml`](../workflows/merge-notice.md)                                                 |
+| a "this repo merges via `/merge`" note on new PRs                 | the [PR template](../concepts/fast-forward-merge.md#telling-contributors) (not a workflow)          |
 | new issues collected on the org Roadmap board                     | [`add-to-project.yaml`](../workflows/add-to-project.md)                                             |
 | dependency updates on the repo's own schedule                     | [`renovate.yaml`](../workflows/renovate.md)                                                         |
 

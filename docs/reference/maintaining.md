@@ -28,7 +28,6 @@ so this repository always runs the current definition rather than a release:
 | `self-release.yaml`          | `release.yaml`          | non-draft, no goreleaser; the `docs` job publishes this site; `vanity-tags`   |
 | `self-merge.yaml`            | `merge.yaml`            | `workflow_run` on CI, Security Analysis and Merge Review Ack                  |
 | `self-merge-review-ack.yaml` | `merge-review-ack.yaml` |                                                                               |
-| `self-merge-notice.yaml`     | `merge-notice.yaml`     |                                                                               |
 | `self-add-to-project.yaml`   | `add-to-project.yaml`   |                                                                               |
 | `self-renovate.yaml`         | `renovate.yaml`         | also this repository's own dependency automation (action SHAs, `.mise` tag)   |
 

@@ -33,11 +33,17 @@ Copy each caller you want from [`examples/`](https://github.com/bitwise-media-gr
 into `.github/workflows/`, keeping the file names:
 
 ```sh
-for wf in ci security release merge merge-review-ack merge-notice add-to-project renovate; do
+for wf in ci security release merge merge-review-ack add-to-project renovate; do
   curl -fsSL "https://raw.githubusercontent.com/bitwise-media-group/github-workflows/main/examples/$wf.yaml" \
     -o ".github/workflows/$wf.yaml"
 done
+curl -fsSL \
+  "https://raw.githubusercontent.com/bitwise-media-group/github-workflows/main/examples/pull_request_template.md" \
+  -o .github/pull_request_template.md
 ```
+
+The last command fetches the [PR template](../concepts/fast-forward-merge.md#telling-contributors) that tells
+contributors the repository merges with `/merge`.
 
 Change what the caller owns to suit the repository:
 
@@ -83,5 +89,5 @@ The variables and secrets are org-level, so a new repository normally only needs
 
 ## 6. Open a pull request
 
-The first PR exercises CI and Security Analysis, the merge notice comment appears, and an approval followed by `/merge`
-(or `/auto-merge`) lands it. Merging it to `main` runs Release, which opens the first release PR.
+The first PR exercises CI and Security Analysis, its description opens with the PR template, and an approval followed by
+`/merge` (or `/auto-merge`) lands it. Merging it to `main` runs Release, which opens the first release PR.

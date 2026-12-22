@@ -24,7 +24,6 @@ action is pinned to a full commit SHA; the org Renovate bot
 | [`release.yaml`](#releaseyaml)                   | any      | release-please (two-pass) → `mise run release` (if the release is a draft or `.goreleaser.yaml`; GoReleaser binaries, signed + notarized, or any build + npm/PyPI publish) + `mise run docs-build` to Pages (if `zensical.toml`); vanity tags |
 | [`merge.yaml`](#mergeyaml)                       | any      | signature-preserving fast-forward merge — `/merge` now, or `/auto-merge` (comment/label) when approved + green                                                                                                                                |
 | [`merge-review-ack.yaml`](#merge-review-ackyaml) | any      | companion to `merge.yaml` — lets fork PRs auto-merge promptly when approved after CI is green                                                                                                                                                 |
-| [`merge-notice.yaml`](#merge-noticeyaml)         | any      | posts a one-time "this repo merges via `/merge`" comment on new PRs                                                                                                                                                                           |
 | [`add-to-project.yaml`](#add-to-projectyaml)     | any      | adds newly opened issues to a shared org Projects v2 board via a "Project Sync" App token                                                                                                                                                     |
 | [`renovate.yaml`](#renovateyaml)                 | any      | per-repository Renovate run — the org bot's App, config and preset on this repo's own schedule, plus instant runs on a dashboard / PR checkbox tick                                                                                           |
 
@@ -311,30 +310,6 @@ jobs:
 
 Full example: [`examples/merge-review-ack.yaml`](examples/merge-review-ack.yaml).
 
-### `merge-notice.yaml`
-
-_Any repo._ Posts a one-time comment on newly opened PRs explaining the repo merges via `/merge`. Uses
-`pull_request_target` so the notice reaches fork PRs too.
-
-- **Inputs:** `pr-number` — required; `runs-on` (default `ubuntu-latest`; any Linux or macOS runner).
-- **Secrets:** none.
-- **Permissions (caller grants):** `pull-requests: write`.
-
-```yaml
-on:
-  pull_request_target:
-    types: [opened]
-permissions:
-  pull-requests: write
-jobs:
-  notice:
-    uses: bitwise-media-group/github-workflows/.github/workflows/merge-notice.yaml@v2
-    with:
-      pr-number: ${{ github.event.pull_request.number }}
-```
-
-Full example: [`examples/merge-notice.yaml`](examples/merge-notice.yaml).
-
 ### `add-to-project.yaml`
 
 _Any repo._ Adds the triggering issue (or PR) to a shared organisation **Projects v2** board — the org "Roadmap" — so
@@ -497,8 +472,10 @@ copied caller works either way. Avoid `@main` except for short-lived testing.
 
 ## Fast-forward merge: org setup
 
-`merge.yaml` (the `/merge` + auto-merge flows) drives the `bitwise-media-group/ff-merge` action; `merge-notice.yaml`
-posts the companion convention reminder. The one-time org setup (the "FF Merge" GitHub App, its ruleset bypass, and the
+`merge.yaml` (the `/merge` + auto-merge flows) drives the `bitwise-media-group/ff-merge` action. To tell contributors
+about the convention, copy [`examples/pull_request_template.md`](examples/pull_request_template.md) to
+`.github/pull_request_template.md`: GitHub pre-fills every new PR's description with it, fork PRs included, with no
+workflow and no `pull_request_target`. The one-time org setup (the "FF Merge" GitHub App, its ruleset bypass, and the
 `FF_MERGE_CLIENT_ID` variable + `FF_MERGE_PRIVATE_KEY` secret) is documented in
 [`bitwise-media-group/ff-merge`](https://github.com/bitwise-media-group/ff-merge).
 
@@ -631,11 +608,10 @@ and `self-release.yaml` calls `release.yaml` (a non-draft release and no `.gorel
 the `docs` job publishing the site to Pages, and the `vanity-tags` job). `self-security.yaml` stays a bespoke
 `actions`-only scan: the library has no compilable Go and no JS/TS product source, so an `actions` CodeQL pass is the
 whole surface. The `/merge` + auto-merge flows (`self-merge.yaml`), its fork-PR review-ack companion
-(`self-merge-review-ack.yaml`), the merge notice (`self-merge-notice.yaml`) and the per-repo Renovate run
-(`self-renovate.yaml`) dogfood the rest. That Renovate run is also this repo's own dependency automation (action SHA
-pins and the `.mise` submodule tag), on the org bot's config from
-[`bitwise-media-group/renovate-config`](https://github.com/bitwise-media-group/renovate-config). Validate a change to a
-reusable workflow by temporarily pointing a real consumer's caller at a feature branch or SHA (`@your-branch`) and
+(`self-merge-review-ack.yaml`) and the per-repo Renovate run (`self-renovate.yaml`) dogfood the rest. That Renovate run
+is also this repo's own dependency automation (action SHA pins and the `.mise` submodule tag), on the org bot's config
+from [`bitwise-media-group/renovate-config`](https://github.com/bitwise-media-group/renovate-config). Validate a change
+to a reusable workflow by temporarily pointing a real consumer's caller at a feature branch or SHA (`@your-branch`) and
 opening a PR there.
 
 ## Releasing this repo

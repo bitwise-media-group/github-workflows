@@ -43,7 +43,6 @@ nav = [
     { "release.yaml" = "workflows/release.md" },
     { "merge.yaml" = "workflows/merge.md" },
     { "merge-review-ack.yaml" = "workflows/merge-review-ack.md" },
-    { "merge-notice.yaml" = "workflows/merge-notice.md" },
     { "add-to-project.yaml" = "workflows/add-to-project.md" },
     { "renovate.yaml" = "workflows/renovate.md" },
   ] },
