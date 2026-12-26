@@ -207,7 +207,7 @@ jobs:
       # same-repo PRs still fail loudly.
       - name: Upload coverage report
         if: ${{ hashFiles('coverage.out', 'lcov.info', 'cobertura-coverage.xml') != '' }}
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7.2.0
         with:
           files: ${{ hashFiles('coverage.out') && 'coverage.out' || hashFiles('lcov.info') && 'lcov.info' || 'cobertura-coverage.xml' }}
           disable_search: true
@@ -223,7 +223,7 @@ jobs:
       # now fails); codecov-action uploads JUnit via `report_type: test_results`.
       - name: Upload test results
         if: hashFiles('junit.xml')
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7.2.0
         with:
           report_type: test_results
           # the artifact holds only this one file; don't let the action walk the tree
