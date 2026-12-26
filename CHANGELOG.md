@@ -1,5 +1,17 @@
 # Changelog
 
+## [9.0.1](https://github.com/bitwise-media-group/github-workflows/compare/v9.0.0...v9.0.1) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** update codecov/codecov-action action to v7.2.0 ([#368](https://github.com/bitwise-media-group/github-workflows/issues/368)) ([1706b03](https://github.com/bitwise-media-group/github-workflows/commit/1706b03cf3eb7a434b4abafe58b2576972a89497))
+* **deps:** update dependency jdx/mise to v2026.12.13 ([#359](https://github.com/bitwise-media-group/github-workflows/issues/359)) ([0f2fe4d](https://github.com/bitwise-media-group/github-workflows/commit/0f2fe4de03e7c7f65e2dc8806842515406ffc164))
+* **deps:** update dependency jdx/mise to v2026.12.14 ([#362](https://github.com/bitwise-media-group/github-workflows/issues/362)) ([5e58099](https://github.com/bitwise-media-group/github-workflows/commit/5e580994be3c6efaabcaedc94bed9397ffa52597))
+* **deps:** update dependency jdx/mise to v2026.12.15 ([#365](https://github.com/bitwise-media-group/github-workflows/issues/365)) ([c87ab30](https://github.com/bitwise-media-group/github-workflows/commit/c87ab308b49a688a84c73f5a5e43c43ac8f5a6fd))
+* **deps:** update dependency jdx/mise to v2026.12.16 ([#369](https://github.com/bitwise-media-group/github-workflows/issues/369)) ([bd3872d](https://github.com/bitwise-media-group/github-workflows/commit/bd3872dead47c84dd7b97a376eabf31518c65442))
+* **deps:** update renovatebot/github-action action to v48.0.4 ([#363](https://github.com/bitwise-media-group/github-workflows/issues/363)) ([ac3e211](https://github.com/bitwise-media-group/github-workflows/commit/ac3e21183e1d30a9647c5f394c2d0a4380dd6dd0))
+
 ## [9.0.0](https://github.com/bitwise-media-group/github-workflows/compare/v8.5.1...v9.0.0) (2026-12-22)
 
 
