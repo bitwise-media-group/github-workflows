@@ -154,7 +154,7 @@ runs:
     # Signing and publishing run here, so never restore a tool store a pull
     # request could have written (cache poisoning).
     - name: Set up mise
-      uses: jdx/mise-action@c722c743dbd892aaee8cd40b27c07c71f159aa28 # v5.7.0
+      uses: jdx/mise-action@a5ec3d509d64a7ab52a24d42140b1d69468bb72d # v5.7.1
       with:
         # an exact version, and no sha256 input: the action then verifies the
         # download for the runner's platform against the release's Sigstore-signed
