@@ -167,7 +167,7 @@ jobs:
       # keyed on the pins plus this install list.
       - if: matrix.language == 'go'
         name: Setup mise (go)
-        uses: jdx/mise-action@a5ec3d509d64a7ab52a24d42140b1d69468bb72d # v5.7.1
+        uses: jdx/mise-action@52c224d3fd1306f28093070a2459b5ad26d3fcf7 # v5.8.0
         with:
           # an exact version, and no sha256 input: the action then verifies the
           # download for the runner's platform against the release's Sigstore-signed
