@@ -1,5 +1,28 @@
 # Changelog
 
+## [9.0.1](https://github.com/bitwise-media-group/github-workflows/compare/v9.0.0...v9.0.1) (2027-01-02)
+
+
+### Bug Fixes
+
+* **deps:** update codecov/codecov-action action to v7.2.0 ([#368](https://github.com/bitwise-media-group/github-workflows/issues/368)) ([1706b03](https://github.com/bitwise-media-group/github-workflows/commit/1706b03cf3eb7a434b4abafe58b2576972a89497))
+* **deps:** update dependency jdx/mise to v2026.12.13 ([#359](https://github.com/bitwise-media-group/github-workflows/issues/359)) ([0f2fe4d](https://github.com/bitwise-media-group/github-workflows/commit/0f2fe4de03e7c7f65e2dc8806842515406ffc164))
+* **deps:** update dependency jdx/mise to v2026.12.14 ([#362](https://github.com/bitwise-media-group/github-workflows/issues/362)) ([5e58099](https://github.com/bitwise-media-group/github-workflows/commit/5e580994be3c6efaabcaedc94bed9397ffa52597))
+* **deps:** update dependency jdx/mise to v2026.12.15 ([#365](https://github.com/bitwise-media-group/github-workflows/issues/365)) ([c87ab30](https://github.com/bitwise-media-group/github-workflows/commit/c87ab308b49a688a84c73f5a5e43c43ac8f5a6fd))
+* **deps:** update dependency jdx/mise to v2026.12.16 ([#369](https://github.com/bitwise-media-group/github-workflows/issues/369)) ([bd3872d](https://github.com/bitwise-media-group/github-workflows/commit/bd3872dead47c84dd7b97a376eabf31518c65442))
+* **deps:** update dependency jdx/mise to v2026.12.17 ([#371](https://github.com/bitwise-media-group/github-workflows/issues/371)) ([4bb5822](https://github.com/bitwise-media-group/github-workflows/commit/4bb5822b63cee3980fb7217546f52d97538d62a9))
+* **deps:** update dependency jdx/mise to v2026.12.18 ([#372](https://github.com/bitwise-media-group/github-workflows/issues/372)) ([ff7d6cb](https://github.com/bitwise-media-group/github-workflows/commit/ff7d6cbd260b84a395f5dff5b5bb85181066c83f))
+* **deps:** update dependency jdx/mise to v2026.12.19 ([#374](https://github.com/bitwise-media-group/github-workflows/issues/374)) ([d6f8790](https://github.com/bitwise-media-group/github-workflows/commit/d6f8790cb7d4d1d2403e0d75e49801d75c01305e))
+* **deps:** update dependency jdx/mise to v2026.12.20 ([#376](https://github.com/bitwise-media-group/github-workflows/issues/376)) ([c89db07](https://github.com/bitwise-media-group/github-workflows/commit/c89db07f5e665560f130120a101966c21b16fe77))
+* **deps:** update dependency jdx/mise to v2026.12.21 ([#377](https://github.com/bitwise-media-group/github-workflows/issues/377)) ([d3b8b41](https://github.com/bitwise-media-group/github-workflows/commit/d3b8b418e17dd30f59a4a44bf92ec4324c4b0f80))
+* **deps:** update dependency jdx/mise to v2026.12.22 ([#381](https://github.com/bitwise-media-group/github-workflows/issues/381)) ([faf9599](https://github.com/bitwise-media-group/github-workflows/commit/faf9599097e904c27850240a6e68ba9293c052d1))
+* **deps:** update jdx/mise-action action to v5.7.0 ([#370](https://github.com/bitwise-media-group/github-workflows/issues/370)) ([cbf89e9](https://github.com/bitwise-media-group/github-workflows/commit/cbf89e9550880285ec6d546b4ce3a9ca327a237d))
+* **deps:** update jdx/mise-action action to v5.7.1 ([#375](https://github.com/bitwise-media-group/github-workflows/issues/375)) ([7b46213](https://github.com/bitwise-media-group/github-workflows/commit/7b462139d74a62ecac27fd82731eb5f9d36835e3))
+* **deps:** update jdx/mise-action action to v5.8.0 ([#378](https://github.com/bitwise-media-group/github-workflows/issues/378)) ([c4dd309](https://github.com/bitwise-media-group/github-workflows/commit/c4dd309ba6c66a79595332c5fe9c1be1384d11df))
+* **deps:** update renovatebot/github-action action to v48.0.4 ([#363](https://github.com/bitwise-media-group/github-workflows/issues/363)) ([ac3e211](https://github.com/bitwise-media-group/github-workflows/commit/ac3e21183e1d30a9647c5f394c2d0a4380dd6dd0))
+* **deps:** update zizmorcore/zizmor-action action to v0.10.0 ([#379](https://github.com/bitwise-media-group/github-workflows/issues/379)) ([e5ea0f8](https://github.com/bitwise-media-group/github-workflows/commit/e5ea0f87d983a716c406d4aa10ad5cfb490252c8))
+* **renovate:** mount buildx outside the image's linked plugin folder ([a322edb](https://github.com/bitwise-media-group/github-workflows/commit/a322edb8cb11da314512a798d8bc2afe8218ba1d))
+
 ## [9.0.0](https://github.com/bitwise-media-group/github-workflows/compare/v8.5.1...v9.0.0) (2026-12-22)
 
 
